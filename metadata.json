@@ -1,0 +1,6 @@
+{
+  "name": "법무법인 남일",
+  "description": "민사, 형사, 기업법무 사건을 전담하는 대구 수성구 법무법인 남일 공식 홈페이지. 온라인 상담 예약 및 분야별 전담 변호사 직접 수행 체계를 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
